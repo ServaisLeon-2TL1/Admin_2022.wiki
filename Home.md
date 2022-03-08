@@ -12,6 +12,7 @@ Welcome to the Admin_2022 wiki!
 ## 
 Répartition des tâches
 | DNS | Web | Services internes | Mail | VoIP | Prototype |
+| ------------- | ------------- | ------------- | ------------- |
 Analyse 	Toto (2*) 	Tutu (3*) 	<nom étudiant> 	<nom étudiant> 	<nom étudiant> 	<nom étudiant>
 Configuration 						
 Documentation 						
