@@ -29,10 +29,13 @@ Il existe deux solutions très connus possibles. Apache et NGINX, les deux sont 
 
 
 
-Lister les candidats répondant aux besoins techniques.  Décrire leurs spécificités, et les comparant sur base d'éléments étayés par des sources fiables (ex : si vous indiquez que tel logiciel est plus rapide que tel autre, fournissez une référence vers un benchmark comparatif). 
-
 ## Choix et justification d'une solution
 
+Mon choix sera Apache car il est:
+* stable
+* beaucoup de tuto
+* gratuit est deploiment rapide
+* bonne documentation
 Parmi les candidats identifiés plus haut, présenter celui qui a été choisi.  Indiquez quels éléments ont permis de sélectionner cette solution particulière, et mettez en avant en quoi elle convient spécifiquement au besoin client.  
 
 ## Schéma du réseau WoodyToys
