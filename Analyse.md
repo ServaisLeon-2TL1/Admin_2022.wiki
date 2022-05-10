@@ -16,6 +16,16 @@ Woodytoys souhaite avoir un site web vitrine avec l'adress suivante: www.woodyto
 
 Il existe deux solutions très connus possibles. Apache et NGINX, les deux sont gratuits. Ici en dessous vous trouvez une liste comparatif:
 
+| Caractéristique | NGINX | Apache |
+|---|---|---|
+| Prix | Gratuit | Gratuit |
+| Language | C | C |
+| Apparistion | 2002 | 1995 |
+| Système opérateur | FreeBSD, Linux, Solaris, IBM AIX, HP-UX, macOS, Windows | Windows, macOS, Linux |
+|  |  |  |
+|  |  |  |
+
+
 
 Lister les candidats répondant aux besoins techniques.  Décrire leurs spécificités, et les comparant sur base d'éléments étayés par des sources fiables (ex : si vous indiquez que tel logiciel est plus rapide que tel autre, fournissez une référence vers un benchmark comparatif). 
 
