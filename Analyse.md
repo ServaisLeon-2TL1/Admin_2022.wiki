@@ -1,14 +1,21 @@
-# Analyse du service DNS
+# Analyse du service WEB
 
 Responsable : Léon Servais
 
-Statut de l'étape : en cours de réalisation / en cours d'évaluation / validée
+Statut de l'étape : en cours de réalisation
 
 ## Besoins techniques 
 
-Au départ du cahier des charges, lister les éléments qu'il faudra mettre en place (ex : serveur de fichier, base de données, ...).  Ces éléments doivent être génériques et ne pas encore identifier de solution précise (par ex.  ne pas mentionner à ce stade que vous allez déployer une DB MySQL) 
+Woodytoys souhaite avoir un site web vitrine avec l'adress suivante: www.woodytoys.be, tout le monde peux la voir. Et un deuxième site avec l'adress suivante b2b.woodytoys.be pour ces clients car celle si sera connecter à une base de données.
+
+* Configuration du DNS pour résolver l'adresse du site web
+* Un logiciel pour configurer la base de données
+* Que le tout soit connecter à internet
 
 ## Identification et comparaison des solutions possibles
+
+Il existe deux solutions très connus possibles. Apache et NGINX, les deux sont gratuits. Ici en dessous vous trouvez une liste comparatif:
+
 
 Lister les candidats répondant aux besoins techniques.  Décrire leurs spécificités, et les comparant sur base d'éléments étayés par des sources fiables (ex : si vous indiquez que tel logiciel est plus rapide que tel autre, fournissez une référence vers un benchmark comparatif). 
 
