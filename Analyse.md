@@ -1,8 +1,8 @@
-# Analyse du service [Nom service]
+# Analyse du service DNS
 
-Responsable : [nom de l'étudiant]
+Responsable : Léon Servais
 
-Statut de l'étape : Pas commencée / en cours de réalisation / en cours d'évaluation / validée
+Statut de l'étape : en cours de réalisation / en cours d'évaluation / validée
 
 ## Besoins techniques 
 
