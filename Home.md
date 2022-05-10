@@ -12,7 +12,7 @@
 
 |   | DNS  | Web  | Services internes  | Mail  | VoIP  | Prototype   |
 |---|---|---|---|---|---|---|
-| **Analyse**  | Quentin (2*)  |  | |  |  |  |
+| **Analyse**  |  Léon (2*) |  | |  | Léon (2*) |  |
 | **Configuration**  | Léon (2*)  |   |   |   |   |   |
 | **Documentation**  |   |   |   |   |   |   |
 | **Sécurisation**  |   |   |   |   |   |   |
@@ -22,7 +22,6 @@
 
 | Semaine  | A terminer  |
 |---|---|
-
 | S12  |   |
 | Examen  |   |
 
