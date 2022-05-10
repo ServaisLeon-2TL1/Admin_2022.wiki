@@ -22,8 +22,10 @@ Il existe deux solutions très connus possibles. Apache et NGINX, les deux sont 
 | Language | C | C |
 | Apparistion | 2002 | 1995 |
 | Système opérateur | FreeBSD, Linux, Solaris, IBM AIX, HP-UX, macOS, Windows | Windows, macOS, Linux |
-|  |  |  |
-|  |  |  |
+| Documentation | Complèt | Complèt |
+| Utilisation | Serveur web et reverse proxy | Serveur Web |
+| Traffique | Sait gérer beaucoup de requests | N'est pas capable de gérer plusieur requests qvec beaucoup de contenu |
+| Sécuration | SSL/TLS | SSL/TLS |
 
 
 
