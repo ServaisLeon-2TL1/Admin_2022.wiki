@@ -12,9 +12,9 @@
 
 |   | DNS  | Web  | Services internes  | Mail  | VoIP  | Prototype   |
 |---|---|---|---|---|---|---|
-| **Analyse**  |  Léon (2*) |  | |  | Léon (2*) |  |
-| **Configuration**  | Léon (2*)  |   |   |   |   |   |
-| **Documentation**  |   |   |   |   |   |   |
+| **Analyse**  |   | Léon (3*) | |  | Léon (2*) |  |
+| **Configuration**  | Léon (2*)  |   |   | Léon (3*)  |   |   |
+| **Documentation**  |  Léon (2*) |   |   |  Léon (3*) |   |   |
 | **Sécurisation**  |   |   |   |   |   |   |
 
 
