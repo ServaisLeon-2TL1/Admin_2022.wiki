@@ -40,8 +40,9 @@ Parmi les candidats identifiés plus haut, présenter celui qui a été choisi. 
 
 ## Schéma du réseau WoodyToys
 
-Chaque service à son prope VLAN qui facilite l'agencement de adresse IP.
-![grafik](https://user-images.githubusercontent.com/56824199/168843653-e3da8dcf-3ea4-4498-903d-1ade2f684175.png)
+Chaque département à son prope VLAN qui facilite l'agencement de adresse IP.
+Les deux sites étant en DMZ (www et b2b), ils sont  accessibles via Internet dont un sur le réseau interne de l'entreprise.
+![grafik](https://user-images.githubusercontent.com/56824199/168845125-d8e23f12-76e2-4f56-b964-b72cb1543e5f.png)
  
 
 
