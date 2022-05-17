@@ -6,7 +6,7 @@
 * [[Sécurisation du service DNS]]
 
 # Service Web 
-* [Analyse service Web](https://github.com/ServaisLeon-2TL1/Admin_2022/wiki/)
+* [Analyse service Web](https://github.com/ServaisLeon-2TL1/Admin_2022/wiki/Analyse-WEB)
 * Sécurisation du service B
 
 # Service Mail
