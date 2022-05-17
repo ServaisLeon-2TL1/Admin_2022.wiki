@@ -15,7 +15,7 @@ Woodytoys souhaite avoir un site web vitrine avec l'adress suivante: www.woodyto
 ## Identification et comparaison des solutions possibles
 
 Il existe deux solutions très connus possibles. Apache et NGINX, les deux sont gratuits. Ici en dessous vous trouvez une liste comparatif:
-
+1&2
 | Caractéristique | NGINX | Apache |
 |---|---|---|
 | Prix | Gratuit | Gratuit |
@@ -41,7 +41,7 @@ Parmi les candidats identifiés plus haut, présenter celui qui a été choisi. 
 ## Schéma du réseau WoodyToys
 
 Chaque service à son prope VLAN qui facilite l'agencement de adresse IP.
-![grafik](https://user-images.githubusercontent.com/56824199/168833889-0d7a041e-bfac-473f-a1fc-34e994a1a1fd.png)
+![grafik](https://user-images.githubusercontent.com/56824199/168843653-e3da8dcf-3ea4-4498-903d-1ade2f684175.png)
  
 
 
@@ -56,5 +56,5 @@ Chaque service à son prope VLAN qui facilite l'agencement de adresse IP.
 
 ## Sources
 
-https://kinsta.com/de/blog/nginx-vs-apache/ [10.05.2022]
-https://www.ionos.de/digitalguide/server/knowhow/nginx-vs-apache-ein-webserver-vergleich/ [10.05.2022]
+1 * https://kinsta.com/de/blog/nginx-vs-apache/ [10.05.2022]
+2 * https://www.ionos.de/digitalguide/server/knowhow/nginx-vs-apache-ein-webserver-vergleich/ [10.05.2022]
