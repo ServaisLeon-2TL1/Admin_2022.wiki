@@ -56,3 +56,9 @@ Ex :
 - [] Ecrire le fichier de zone
 - [] Connecter la base de données au serveur web
 - [] ... 
+
+
+## Sources
+
+https://kinsta.com/de/blog/nginx-vs-apache/ [10.05.2022]
+https://www.ionos.de/digitalguide/server/knowhow/nginx-vs-apache-ein-webserver-vergleich/ [10.05.2022]
