@@ -6,7 +6,7 @@ Statut de l'étape : en cours de réalisation
 
 ## Besoins techniques 
 
-Woodytoys souhaite avoir un site web vitrine avec l'adress suivante: www.woodytoys.be, tout le monde peux la voir. Et un deuxième site avec l'adress suivante b2b.woodytoys.be pour ces clients car celle si sera connecter à une base de données.
+Woodytoys souhaite avoir un site web vitrine avec l'adress suivante: www.woodytoys.be, tout le monde peut le voir. Et un deuxième site avec l'adresse suivante b2b.woodytoys.be pour ces clients car celle si sera connecter à une base de données.
 
 * Configuration du DNS pour résolver l'adresse du site web
 * Un logiciel pour configurer la base de données
@@ -47,10 +47,13 @@ Chaque service à son prope VLAN qui facilite l'agencement de adresse IP.
 
 ## Liste des tâches
 
-    * Le fichier index.php contient le contenu HTMLet le php du site b2b.
-    * Le fichier default-ssl.conf contient la configuration de Apache.
-    * Le fichier index.html contient le contentu HTML du site www.
-    * La base de donnée est configuré dans l'intranet.
+    * Étape 1 : Configurer IIS. ...
+    * Étape 2 : Télécharger les fichiers. ...
+    * Étape 3 : Extraire les fichiers. ...
+    * Étape 4 : Configuration d'Apache. ...
+    * Étape 4 : modification de la racine de la page Web (facultatif) ...
+    * Étape 5 : Test de votre installation. ...
+    * Étape 6 : installation d'Apache en tant que service Windows.
 
 
 
