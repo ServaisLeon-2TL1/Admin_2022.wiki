@@ -47,15 +47,11 @@ Chaque service à son prope VLAN qui facilite l'agencement de adresse IP.
 
 ## Liste des tâches
 
-Présentation des tâches à effectuer pour configurer le service.  Le responsable de la configuration coche les cases réalisées au fur et à mesure de l'avancement.  
+    * Le fichier index.php contient le contenu HTMLet le php du site b2b.
+    * Le fichier default-ssl.conf contient la configuration de Apache.
+    * Le fichier index.html contient le contentu HTML du site www.
+    * La base de donnée est configuré dans l'intranet.
 
-Ex : 
-
-- [] Installer le serveur, 
-- [] Limiter les requêtes aux clients internes
-- [] Ecrire le fichier de zone
-- [] Connecter la base de données au serveur web
-- [] ... 
 
 
 ## Sources
