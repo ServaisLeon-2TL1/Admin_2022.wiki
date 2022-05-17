@@ -40,9 +40,9 @@ Parmi les candidats identifiés plus haut, présenter celui qui a été choisi. 
 
 ## Schéma du réseau WoodyToys
 
-<Lien permettant l'affichage du schéma global>
-
-Présenter et justifier l'agencement des éléments de ce service spécifique dans le schéma réseau global de l'infrastructure telle qu'elle pourrait être déployée dans l'entreprise.  
+Chaque service à son prope VLAN qui facilite l'agencement de adresse IP.
+![grafik](https://user-images.githubusercontent.com/56824199/168833889-0d7a041e-bfac-473f-a1fc-34e994a1a1fd.png)
+ 
 
 
 ## Liste des tâches
