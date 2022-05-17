@@ -56,5 +56,5 @@ Chaque service à son prope VLAN qui facilite l'agencement de adresse IP.
 
 ## Sources
 
-1 * https://kinsta.com/de/blog/nginx-vs-apache/ [10.05.2022]
-2 * https://www.ionos.de/digitalguide/server/knowhow/nginx-vs-apache-ein-webserver-vergleich/ [10.05.2022]
+ * 1 https://kinsta.com/de/blog/nginx-vs-apache/ [10.05.2022]
+ * 2 https://www.ionos.de/digitalguide/server/knowhow/nginx-vs-apache-ein-webserver-vergleich/ [10.05.2022]
