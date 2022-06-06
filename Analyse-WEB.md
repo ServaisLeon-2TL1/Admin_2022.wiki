@@ -6,11 +6,13 @@ Statut de l'étape : en cours de réalisation
 
 ## Besoins techniques 
 
-Woodytoys souhaite avoir un site web vitrine avec l'adress suivante: www.woodytoys.be, tout le monde peut le voir. Et un deuxième site avec l'adresse suivante b2b.woodytoys.be pour ces clients car celle si sera connecter à une base de données.
+Woodytoys souhaite avoir un site web vitrine avec l'adresse suivante: www.woodytoys.be, tout le monde peut le voir. Et un deuxième site avec l'adresse suivante b2b.woodytoys.be pour ces clients car celle si sera connecter à une base de données, ici les professionels peuvent voir la liste des produits disponibles qui sont à vendre et passer des commandes.
 
+* Mise en place de deux serveur web, un pour le site web statique www.woodytoys.be et un pour le site web dynamique connecter à une DB b2b.woodytoys.b
 * Configuration du DNS pour résolver l'adresse du site web
 * Un logiciel pour configurer la base de données
 * Que le tout soit connecter à internet
+* Sécuriser les sites web + la DB
 
 ## Identification et comparaison des solutions possibles
 
