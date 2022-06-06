@@ -26,7 +26,7 @@ Il existe deux solutions très connus possibles. Apache et NGINX, les deux sont 
 | Système opérateur | FreeBSD, Linux, Solaris, IBM AIX, HP-UX, macOS, Windows | Windows, macOS, Linux |
 | Documentation | Complèt | Complèt |
 | Utilisation | Serveur web et reverse proxy | Serveur Web |
-| Traffique | Sait gérer beaucoup de requests | N'est pas capable de gérer plusieur requests qvec beaucoup de contenu |
+| Traffique | Sait gérer beaucoup de requests | Perfomance réduite quand il y a beaucoup des requests en même temps |
 | Sécuration | SSL/TLS | SSL/TLS |
 
 
@@ -62,5 +62,6 @@ Les deux sites étant en DMZ (www et b2b), ils sont  accessibles via Internet do
 
 ## Sources
 
- * 1 https://kinsta.com/de/blog/nginx-vs-apache/ [10.05.2022]
- * 2 https://www.ionos.de/digitalguide/server/knowhow/nginx-vs-apache-ein-webserver-vergleich/ [10.05.2022]
+ * [1] Tonino Jankov, "Nginx gegen Apache: Webserver Showdown", 10 février 2022, https://kinsta.com/de/blog/nginx-vs-apache/ [10.05.2022]
+ * [2] KnowHow, "NGINX vs. Apache: Die beliebtesten Open-Source-Webserver im Vergleich", 8 novembre 2017, https://www.ionos.de/digitalguide/server/knowhow/nginx-vs-apache-ein-webserver-vergleich/ [10.05.2022]
+ * [3] https://de.ryte.com/wiki/Apache_HTTP_Server
