@@ -7,7 +7,6 @@
 
 # Service Web 
 * [[Analyse service Web]]
-* Sécurisation du service B
 
 # Service Mail
 * [[Etat des configurations du service Mail]]
@@ -16,4 +15,3 @@
 
 # Service VoIP
 * [[Analyse service VoIP]]
-* Sécurisation du service B
