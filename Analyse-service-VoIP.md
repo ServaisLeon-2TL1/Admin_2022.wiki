@@ -35,16 +35,14 @@ La société woodytoys à besoin d'un plan d'adressage pour tout ces bureaux/dé
 Il existe deux solutions très connus possibles. Apache et NGINX, les deux sont gratuits. Ici en dessous vous trouvez une liste comparatif:
 1&2
 
-| Caractéristique | Asterisk | FreeSwitch | 3CX |
+| Caractéristique | Asterisk | FreeSWITCH | Elastix |
 |---|---|---|---|
-| Prix | Gratuit | Gratuit | |
-| Language | C | C | |
-| Apparistion | 2002 | 1995 | |
-| Système opérateur | FreeBSD, Linux, Solaris, IBM AIX, HP-UX, macOS, Windows | Windows, macOS, Linux | |
-| Documentation | Complèt | Complèt | |
-| Open-source | Oui | Oui | |
-| Serveur | "léger" sur le serveur | plus "lourd" sur le serveur | |
-| Sécuration | SSL/TLS | SSL/TLS | |
+| Gratuit | Oui | Oui | Non |
+| GUI/Config Basé Web| Oui | Non | Oui |
+| Vidéo Appel | Oui | Oui | Oui |
+| App Mobile | Oui | Non | Oui |
+| Documentation | Très Complèt | Complèt | Difficile à trouver |
+| Sécuration | TLS/SRTP | ZRTF/DTLS | TLS |
 
 
 
@@ -81,4 +79,6 @@ Les deux sites étant en DMZ (www et b2b), ils sont  accessibles via Internet do
 
  * [1] Daniel Noworatzky, "All-about-freeswitch-and-how-it-compares-with-asterisk", 9 septembre 2020, https://telecomreseller.com/2020/09/09/all-about-freeswitch-and-how-it-compares-with-asterisk/ [10.05.2022]
  * [2] Volker Lange-Janson, "Eine einfache Asterisk-Konfiguration für einen SIP-Server als Telefonanlage", 1 mai 2022, https://elektronikbasteln.pl7.de/eine-einfache-asterisk-konfiguration-fuer-einen-sip-server-als-telefonanlage [10.05.2022]
- * [3] https://de.ryte.com/wiki/Apache_HTTP_Server
+ * [3] Matt Grech, "10 Best Free Open Source PBX Software Solutions", 23 septembre 2016 https://getvoip.com/blog/2016/09/23/best-open-source-pbx-software/ [6.06.2022]
+ * [4] Malcolm Davenport, "Secure Calling Tutorial", 12 janvier 2022 https://wiki.asterisk.org/wiki/display/AST/Secure+Calling+Tutorial [6.06.2022]
+ * [5] Wikipedia, "FreeSWITCH", 20 janvier 2022 https://en.wikipedia.org/wiki/FreeSWITCH [6.06.2022]
