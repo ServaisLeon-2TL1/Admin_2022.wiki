@@ -3,7 +3,7 @@
 ## Informations sur le groupe
 
 * Membres du groupe : 
-- Servais Léon
+>  Servais Léon
 
 
 ## Répartition des tâches
