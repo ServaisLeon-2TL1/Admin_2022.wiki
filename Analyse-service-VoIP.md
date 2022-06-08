@@ -45,7 +45,7 @@ FreeSWITCH était à l'origine également basé sur la plate-forme Asterisk et a
 
 Basé à l'origine sur la plateforme Asterisk, Elastix offre un logiciel serveur de communications unifiées open source avec des fonctions IP-PBX, e-mail, messagerie instantanée, fax et même de collaboration. En raison de son orientation vers le marché des entrepreneurs, cet outil est entièrement gratuit pour une utilisation commerciale ou personnelle. Il intègre également des fonctions provenant d'autres projets open source tels que FreePBX, HylaFAX, Openfire et Postfix.
 
-[3]
+[2] [3] [4]
 
 | Caractéristique | Asterisk | FreeSWITCH | Elastix |   
 |---|---|---|---|
