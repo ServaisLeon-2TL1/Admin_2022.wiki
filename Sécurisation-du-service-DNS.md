@@ -25,16 +25,22 @@ Que faire confiances à des sites HTTPS. Protéger le serveur DNS avec un pare-f
 
 # Contre-mesures mise en place.
 
-# DNSSEC
+## DNSSEC
 
 Pour créer und signature cryptographique des record DNS. Ils font simplement ajoutes cette ligne dans "named.conf.options":
+
 ![grafik](https://user-images.githubusercontent.com/56824199/172698126-c8eca506-be4e-48b2-8c47-3b5bc28a8ff2.png)
 
-# Recursion
+## Recursion
 
 Pour éviter des attaques avec de nombreuses requêtes pour essayer de crasher le serveur on interdit les requêtes récurssives.
 Pour cela on doit simplement ajouter ces deux lignes dans "named.conf.options":
+
 ![grafik](https://user-images.githubusercontent.com/56824199/172698764-dc1c82d3-44c3-4635-8b00-cf513938a392.png)
+
+
+
+
 
 
 
