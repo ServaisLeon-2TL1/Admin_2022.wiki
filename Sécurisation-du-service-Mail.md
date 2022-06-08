@@ -104,7 +104,7 @@ Les politiques DMARC vous permettent de spécifier que le courrier électronique
 
 # Identification des risques résiduels (non-couverts par des contre-mesures)
 
-* Les employerdoivent être formés à l'utilisation correcte des adresses mails. Ils ne doivent pas cliquer sur n'importe quoi ou télécharger n'importe quoi.
+* Les employer doivent être formés à l'utilisation correcte des adresses mails. Ils ne doivent pas cliquer sur n'importe quoi ou télécharger n'importe quoi.
 
 ## Sources
 
