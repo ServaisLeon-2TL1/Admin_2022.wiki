@@ -11,9 +11,9 @@ Woodytoys souhaite avoir un site web vitrine avec l'adresse suivante: www.woodyt
 * Que le tout soit connecter à internet
 * Sécuriser les sites web + la DB
 
-## Identification et comparaison des solutions possibles [1] [2]
+## Identification et comparaison des solutions possibles [1] [2] [4]
 
-Il existe deux solutions très connus possibles. Apache et NGINX, les deux sont gratuits. Ici en dessous vous trouvez une liste comparatif:
+Il existe deux solutions très connus possibles. Apache et NGINX, les deux sont gratuits.
 
 | Caractéristique | NGINX | Apache |
 |---|---|---|
@@ -23,8 +23,8 @@ Il existe deux solutions très connus possibles. Apache et NGINX, les deux sont 
 | Système opérateur | FreeBSD, Linux, Solaris, IBM AIX, HP-UX, macOS, Windows | Windows, macOS, Linux |
 | Documentation | Complèt | Complèt |
 | Utilisation | Serveur web et reverse proxy | Serveur Web |
-| Traffique | Sait gérer beaucoup de requests | Perfomance réduite quand il y a beaucoup des requests en même temps |
 | Sécuration | SSL/TLS | SSL/TLS |
+| Mise en place | Pas si simple | Très simple |
 
 
 
@@ -57,3 +57,4 @@ Le serveur WEB ce trouve dans la DMZ pour qu'il soit accesible depuis l'extérie
  * [1] Tonino Jankov, "Nginx gegen Apache: Webserver Showdown", 10 février 2022, https://kinsta.com/de/blog/nginx-vs-apache/ [10.05.2022]
  * [2] KnowHow, "NGINX vs. Apache: Die beliebtesten Open-Source-Webserver im Vergleich", 8 novembre 2017, https://www.ionos.de/digitalguide/server/knowhow/nginx-vs-apache-ein-webserver-vergleich/ [10.05.2022]
  * [3] https://de.ryte.com/wiki/Apache_HTTP_Server
+ * [4] Wiki IONOS "Apache-Webserver einrichten und konfigurieren", 19 février 2019, https://www.ionos.de/digitalguide/server/konfiguration/apache-webserver-einrichten-so-wirds-gemacht/ [27.05.2022]
