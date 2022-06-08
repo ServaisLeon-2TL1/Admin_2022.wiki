@@ -16,11 +16,13 @@ Dans le container créer par le dockerfile les fichier de configuration sont pla
 * Le fichier named.conf.local contient la configuration par zone. En ce moment il y a qu'une zone mais il peut y avoir plusieurs si on le souhaite.
 * Le fichier named.conf.options est la pour configurer les paramètres de sécurité ou autres configuration pour toutes les zones du serveur.
 
-Car il y a que un DNS externe l'organisation des fichier est très basique est simple à comprendre.
+Car il y a qu'un DNS externe l'organisation des fichier est très basique est simple à comprendre.
 
 
 # Maintenance
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
+
+
 
 <Liste des commandes avec explication de chaque étape>
 ## Procédure en cas d'ajout d'un nouvel utilisateur
