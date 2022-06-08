@@ -3,8 +3,8 @@
 Responsable : Léon Servais
 
 
+## Cdc
 
-## Besoins techniques 
 
 La société woodytoys à besoin d'un plan d'adressage pour tout ces bureaux/départements avec les besoins suivant:
 
@@ -20,27 +20,30 @@ La société woodytoys à besoin d'un plan d'adressage pour tout ces bureaux/dé
 10. Les employés ont une boîte vocal.
 11. Bientôt l'entreprise va ce fusionner avec une autre entreprise quel va acheter, donc le plan d'adressage doit être prévu pour que les deux entreprises savent communiquer entre eux.
 
+## Besoins techniques 
 
-* Mise en place de deux serveur web, un pour le site web statique www.woodytoys.be et un pour le site web dynamique connecter à une DB b2b.woodytoys.b
-* Configuration du DNS pour résolver l'adresse du site web
-* Un logiciel pour configurer la base de données
-* Que le tout soit connecter à internet
-* Sécuriser les sites web + la DB
+* Modifier le Firewall pour que les appels de l'externe passe en interne, et que les appels d'interne passe en externe.
+* Création d'un plan d'adressage pour les deux entreprises.
+* Installation d'un serveur VoIP.
+* Configuration d'un serveur VoIP.
+* Etablir un réseau interne entre les différents départements.
+* Configurer un PBAX pour pouvoir communiquer avec des téléphones classiques.
+
 
 ## Identification et comparaison des solutions possibles
 
 Il existe deux solutions très connus possibles. Apache et NGINX, les deux sont gratuits. Ici en dessous vous trouvez une liste comparatif:
 1&2
-| Caractéristique | NGINX | Apache |
+| Caractéristique | Asterisk | FreeSwitch | 3CX
 |---|---|---|
-| Prix | Gratuit | Gratuit |
-| Language | C | C |
-| Apparistion | 2002 | 1995 |
-| Système opérateur | FreeBSD, Linux, Solaris, IBM AIX, HP-UX, macOS, Windows | Windows, macOS, Linux |
-| Documentation | Complèt | Complèt |
-| Utilisation | Serveur web et reverse proxy | Serveur Web |
-| Traffique | Sait gérer beaucoup de requests | Perfomance réduite quand il y a beaucoup des requests en même temps |
-| Sécuration | SSL/TLS | SSL/TLS |
+| Prix | Gratuit | Gratuit | |
+| Language | C | C | |
+| Apparistion | 2002 | 1995 | |
+| Système opérateur | FreeBSD, Linux, Solaris, IBM AIX, HP-UX, macOS, Windows | Windows, macOS, Linux | |
+| Documentation | Complèt | Complèt | |
+| Open-source | Oui | Oui | |
+| Serveur | "léger" sur le serveur | plus "lourd" sur le serveur | |
+| Sécuration | SSL/TLS | SSL/TLS | |
 
 
 
@@ -62,18 +65,19 @@ Les deux sites étant en DMZ (www et b2b), ils sont  accessibles via Internet do
 
 ## Liste des tâches
 
-    * Étape 1 : Configurer IIS. ...
-    * Étape 2 : Télécharger les fichiers. ...
-    * Étape 3 : Extraire les fichiers. ...
-    * Étape 4 : Configuration d'Apache. ...
-    * Étape 4 : modification de la racine de la page Web (facultatif) ...
-    * Étape 5 : Test de votre installation. ...
-    * Étape 6 : installation d'Apache en tant que service Windows.
+    * Étape 1 : Mettre à jour le serveur et tout ces packages.
+    * Étape 2 : Installer le package Asterisk.
+    * Étape 3 : Configurer le fichier sip.conf qui contien la configuration SIP (Session Initiation Protocol).
+    * Étape 4 : Configurer le fichier user.conf pour configurer les utilisateurs.
+    * Étape 5 : Configurer le fichier features.conf pour le renvoi d'appel.
+    * Étape 6 : Configurer le fichier voicemail.conf pour modifier les boîtes vocal.
+    * Étape 7 : Configurer le fichier extensions.conf pour modifier le plan de numérotation.
+    * Étape 8 : Restart le service Asterisk pour que les modification sont prises en comptes.
 
 
 
 ## Sources
 
- * [1] Tonino Jankov, "Nginx gegen Apache: Webserver Showdown", 10 février 2022, https://kinsta.com/de/blog/nginx-vs-apache/ [10.05.2022]
- * [2] KnowHow, "NGINX vs. Apache: Die beliebtesten Open-Source-Webserver im Vergleich", 8 novembre 2017, https://www.ionos.de/digitalguide/server/knowhow/nginx-vs-apache-ein-webserver-vergleich/ [10.05.2022]
+ * [1] Daniel Noworatzky, "All-about-freeswitch-and-how-it-compares-with-asterisk", 9 septembre 2020, https://telecomreseller.com/2020/09/09/all-about-freeswitch-and-how-it-compares-with-asterisk/ [10.05.2022]
+ * [2] KnowHow, "NGINX vs. Apache: Die beliebtesten Open-Source-Webserver im Vergleich", 8 novembre 2017, https://elektronikbasteln.pl7.de/eine-einfache-asterisk-konfiguration-fuer-einen-sip-server-als-telefonanlage [10.05.2022]
  * [3] https://de.ryte.com/wiki/Apache_HTTP_Server
