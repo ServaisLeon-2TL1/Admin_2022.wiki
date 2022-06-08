@@ -35,9 +35,8 @@ Le serveur Apache suffit complètment pour les demandes du client. Grâce à sa 
 
 ## Schéma du réseau WoodyToys
 
-Chaque département à son prope VLAN qui facilite l'agencement de adresse IP.
-Les deux sites étant en DMZ (www et b2b), ils sont  accessibles via Internet dont un sur le réseau interne de l'entreprise.
-![grafik](https://user-images.githubusercontent.com/56824199/168845125-d8e23f12-76e2-4f56-b964-b72cb1543e5f.png)
+Le serveur WEB ce trouve dans la DMZ pour qu'il soit accesible depuis l'extérieur pour afficher le site web vitrine statique et le site web b2b dynamique. La base de données ce situe dans la trusted zone et elle est protéger par un pare-feu car elle n'est pas directement accessible par l'extérieur pour raison de securité.
+![grafik](https://user-images.githubusercontent.com/56824199/172653289-3563ea45-6680-4d8d-a1b9-bc7fce9281ce.png)
  
 
 
