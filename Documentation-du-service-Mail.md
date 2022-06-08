@@ -1,14 +1,3 @@
-# Organisation des configurations
-
-Les fichiers de configuration du service A se trouvent ici (lien vers le répertoire github correspondant).
-
-Ils ont organisés de la manière suivante :
-
-    Les utilisateurs sont définis dans le fichier xxx.cfg
-    Le service principal est configuré dans le fichier yyy.cfg
-    ...
-    ...
-
 # Maintenance
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
 
@@ -33,6 +22,4 @@ En cas de dysfonctionnement, voici les éléments à observer pour trouver des i
 
 ## Erreurs fréquentes
 
-    Oubli de la configuration des ports UDP => le service n'est pas joignable
-    Permissions incorrectes sur le fichier XXX => La page demandée ne s'affiche pas
-    ...
+    * Dovecot ne sais pas lire de caractère special dans le mot de passe pour accèder à la DB, donc il faut ajouter des "XX#XS"
