@@ -43,7 +43,7 @@ FreeSWITCH était à l'origine également basé sur la plate-forme Asterisk et a
 
 ### Elastix [3]
 
-Basé à l'origine sur la plateforme Asterisk, Elastix offre un logiciel serveur de communications unifiées open source avec des fonctions IP-PBX, e-mail, messagerie instantanée, fax et même de collaboration. En raison de son orientation vers le marché des entrepreneurs, cet outil est entièrement gratuit pour une utilisation commerciale ou personnelle. Il intègre également des fonctions provenant d'autres projets open source tels que FreePBX, HylaFAX, Openfire et Postfix, afin de compléter tous les produits de CU disponibles.
+Basé à l'origine sur la plateforme Asterisk, Elastix offre un logiciel serveur de communications unifiées open source avec des fonctions IP-PBX, e-mail, messagerie instantanée, fax et même de collaboration. En raison de son orientation vers le marché des entrepreneurs, cet outil est entièrement gratuit pour une utilisation commerciale ou personnelle. Il intègre également des fonctions provenant d'autres projets open source tels que FreePBX, HylaFAX, Openfire et Postfix.
 
 [3]
 
@@ -70,14 +70,14 @@ restent inchangées, sans frais.
 
 | Poste | Adresse | VoiceMail | Type |   
 |---|---|---|---|
-| Directeur | 100 | | Fixe |
-| Secrétaire | 150 | | PC/Softphone |
-| Atelier | 201 | | Fixe |
-| Hangar | 202 | | Fixe |
-| Comptable aviable | 300 | | Fixe |
-| Comptable 1 | 301 | | Fixe |
-| Comptable 2 | 302 | | Fixe |
-| Commerciaux | 401 | | Fixe/GSM |
+| Directeur | 100 | 1009 | Fixe |
+| Secrétaire | 150 | 1509 | PC/Softphone |
+| Atelier | 201 | 2019 | Fixe |
+| Hangar | 202 | 2029 | Fixe |
+| Comptable aviable | 300 | 3009 | Fixe |
+| Comptable 1 | 301 | 3019 | Fixe |
+| Comptable 2 | 302 | 3029 | Fixe |
+| Commerciaux | 401 | 4019 | Fixe/GSM |
 
 ## Schéma du réseau WoodyToys
 
