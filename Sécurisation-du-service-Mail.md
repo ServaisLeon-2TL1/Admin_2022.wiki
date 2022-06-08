@@ -74,6 +74,29 @@ Les politiques DMARC vous permettent de spécifier que le courrier électronique
 * Le filtre SpamAssassin effectue une analyse du contenu des e-mails entrants. Des points de pénalité sont attribués pour les caractéristiques qui indiquent un spam. Plus un e-mail reçoit de points de pénalité, plus la probabilité qu'il s'agisse d'un spam est élevée. 
 À partir d'un score de 5, l'objet d'un e-mail est marqué [SPAM].  À partir d'un score de 20, un e-mail est directement supprimé du serveur. 
 
+## PTR
+
+* Les enregistrements PTR correspondent aux contraire des enregistrements A. Au lieu d'associer un nom de domaine à une adresse IP, l'inverse est fait. Par conséquent, les enregistrements PTR permettent le reverse DNS.
+
+> Test
+
+## SSL/TLS
+
+* Pour le chiffrement de la communication j'ai utiliser des certificat SSL/TLS.
+
+> Test
+
+
+## Le serveur SMTP n’accepte de relayer que les mails de l’entreprise (non open-relay)
+
+* 
+
+> Test 
+![grafik](https://user-images.githubusercontent.com/56824199/172692788-c467ab1c-9124-4542-a9b8-08eb88d15a70.png)
+
+
+
+
 
 
 
