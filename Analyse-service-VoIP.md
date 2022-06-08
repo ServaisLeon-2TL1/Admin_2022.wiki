@@ -64,7 +64,7 @@ Asterisk convient parfaitement à la mise en place de systèmes dits PBX. Le ter
 Exchange) est souvent utilisé comme synonyme du système téléphonique local. L'avantage de ce
 système est que les appels internes peuvent être effectués directement et que le propriétaire du
 système téléphonique peut effectuer des appels internes gratuitement. Toutes les lignes externes
-restent inchangées, sans frais. 
+restent inchangées, sans frais. En plus de la stabilité.
 
 ## Plan d'adressage
 
@@ -81,9 +81,9 @@ restent inchangées, sans frais.
 
 ## Schéma du réseau WoodyToys
 
-Chaque département à son prope VLAN qui facilite l'agencement de adresse IP.
-Les deux sites étant en DMZ (www et b2b), ils sont  accessibles via Internet dont un sur le réseau interne de l'entreprise.
-![grafik](https://user-images.githubusercontent.com/56824199/168845125-d8e23f12-76e2-4f56-b964-b72cb1543e5f.png)
+Le serveur VoIP(Asterisk) ce trouve dans la DMZ car il doit être accesible par l'extérieur et par l'intérieur. Donc si un utilisateurs accède par l'extérieur au serveur VoIP il ne sais pas affecter d'autres serveur à l'intérieur de l'entreprise. Donc j'ai isolé ce service dans la DMZ. En plus de cela les machines à l'interieur sont protéger par un pare-feu.
+
+![grafik](https://user-images.githubusercontent.com/56824199/172648025-afdb3378-73cf-43ce-bef1-91408b50c77d.png)
  
 
 
