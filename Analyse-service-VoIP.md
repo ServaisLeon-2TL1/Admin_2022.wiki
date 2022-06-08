@@ -36,7 +36,7 @@ Il existe deux solutions très connus possibles. Apache et NGINX, les deux sont 
 1&2
 
 | Caractéristique | Asterisk | FreeSwitch | 3CX |
-|---|---|---|
+|---|---|---|---|
 | Prix | Gratuit | Gratuit | |
 | Language | C | C | |
 | Apparistion | 2002 | 1995 | |
