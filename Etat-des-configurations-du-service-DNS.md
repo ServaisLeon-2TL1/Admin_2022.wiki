@@ -7,6 +7,10 @@ Voici les fonctionnalités qui fonctionnent :
    *  Fonctionnalité 2
       > Quand l'image est lancé le service bind9 est directment démarrer et il ne faut plus entrer dans le container pour le démarrer manuellment.
 
-Ne fonctionnent pas :
+# Check DNS et Mail
 
-   * Fonctionnalité X : Accès refusés aux clients internes. Message de log : <..... >. Pistes suivies : <........ >
+## RR MX
+
+![grafik](https://user-images.githubusercontent.com/56824199/172665541-07b2fabc-1f8c-433f-8467-d7d729351764.png)
+
+
