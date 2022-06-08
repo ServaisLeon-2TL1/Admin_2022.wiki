@@ -1,4 +1,4 @@
-# Organisation des configurations
+# Etat de fonctionnement
 
 ## MariaDB Mailserver
 
