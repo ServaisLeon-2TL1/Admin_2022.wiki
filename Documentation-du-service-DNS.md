@@ -22,6 +22,12 @@ Car il y a qu'un DNS externe l'organisation des fichier est très basique est si
 # Maintenance
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
 
+* Pour mettre à jour le service DNS bind9 ont doit effectuer cette commande:
+> apt-get install --only-upgrade bind9
+
+* Pour modifier un record on doit modifier le fichier zone "db.l2-3". Ensuite on doit reconstruire l'image avec cette commande et ensuite relancer l'images:
+> sudo docker build -t tag. 
+> sudo docker run -dit -p 53:53/udp tag
 
 
 <Liste des commandes avec explication de chaque étape>
