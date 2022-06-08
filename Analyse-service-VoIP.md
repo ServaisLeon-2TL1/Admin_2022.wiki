@@ -72,8 +72,8 @@ restent inchangées, sans frais.
 |---|---|---|---|
 | Directeur | 100 | 1009 | Fixe |
 | Secrétaire | 150 | 1509 | PC/Softphone |
-| Atelier | 201 | 2019 | Fixe |
-| Hangar | 202 | 2029 | Fixe |
+| Atelier | 200 | 2009 | Fixe |
+| Hangar | 250 | 2509 | Fixe |
 | Comptable aviable | 300 | 3009 | Fixe |
 | Comptable 1 | 301 | 3019 | Fixe |
 | Comptable 2 | 302 | 3029 | Fixe |
