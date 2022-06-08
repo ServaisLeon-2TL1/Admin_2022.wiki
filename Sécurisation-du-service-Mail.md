@@ -69,6 +69,12 @@ Les politiques DMARC vous permettent de spécifier que le courrier électronique
 > Test
 ![grafik](https://user-images.githubusercontent.com/56824199/172688834-e3b9845c-dfc6-43e0-913e-0167a8911e98.png)
 
+## SpamAssasin
+
+* Le filtre SpamAssassin effectue une analyse du contenu des e-mails entrants. Des points de pénalité sont attribués pour les caractéristiques qui indiquent un spam. Plus un e-mail reçoit de points de pénalité, plus la probabilité qu'il s'agisse d'un spam est élevée. 
+À partir d'un score de 5, l'objet d'un e-mail est marqué [SPAM].  À partir d'un score de 20, un e-mail est directement supprimé du serveur. 
+
+
 
 
 
@@ -80,6 +86,6 @@ Les politiques DMARC vous permettent de spécifier que le courrier électronique
 
 ## Sources
 
-[1] "Gregor Longariva ", http://www.postfix.org/linuxmag.200006/postfix.html [08.06.2022]
-[2] "Ionos Wiki", "Spam-Versand vermeiden mit SPF-Record", https://www.ionos.de/hilfe/domains/mailserver-und-verwandte-records-konfigurieren/spam-versand-vermeiden-mit-spf-record/ [08.06.2022]
-[3] "Ionos Wiki", "DMARC-Record für eine Domain konfigurieren",https://www.ionos.de/hilfe/domains/mailserver-und-verwandte-records-konfigurieren/dmarc-record-fuer-eine-domain-konfigurieren/ [08.06.2022]
+* [1] "Gregor Longariva ", http://www.postfix.org/linuxmag.200006/postfix.html [08.06.2022]
+* [2] "Ionos Wiki", "Spam-Versand vermeiden mit SPF-Record", https://www.ionos.de/hilfe/domains/mailserver-und-verwandte-records-konfigurieren/spam-versand-vermeiden-mit-spf-record/ [08.06.2022]
+* [3] "Ionos Wiki", "DMARC-Record für eine Domain konfigurieren",https://www.ionos.de/hilfe/domains/mailserver-und-verwandte-records-konfigurieren/dmarc-record-fuer-eine-domain-konfigurieren/ [08.06.2022]
