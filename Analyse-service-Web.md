@@ -11,10 +11,10 @@ Woodytoys souhaite avoir un site web vitrine avec l'adresse suivante: www.woodyt
 * Que le tout soit connecter à internet
 * Sécuriser les sites web + la DB
 
-## Identification et comparaison des solutions possibles
+## Identification et comparaison des solutions possibles [1] [2]
 
 Il existe deux solutions très connus possibles. Apache et NGINX, les deux sont gratuits. Ici en dessous vous trouvez une liste comparatif:
-1&2
+
 | Caractéristique | NGINX | Apache |
 |---|---|---|
 | Prix | Gratuit | Gratuit |
@@ -30,12 +30,8 @@ Il existe deux solutions très connus possibles. Apache et NGINX, les deux sont 
 
 ## Choix et justification d'une solution
 
-Mon choix sera Apache car il est:
-* stable
-* beaucoup de tuto
-* gratuit est deploiment rapide
-* bonne documentation
-Parmi les candidats identifiés plus haut, présenter celui qui a été choisi.  Indiquez quels éléments ont permis de sélectionner cette solution particulière, et mettez en avant en quoi elle convient spécifiquement au besoin client.  
+Le serveur Apache suffit complètment pour les demandes du client. Grâce à sa structure modulaire, différentes fonctions peuvent être intégrées en option. Une combinaison courante est une base de données telle que MySQL avec un langage de script côté serveur tel que PHP, Perl ou Python, qui permet un déploiement dynamique des sites web.
+ 
 
 ## Schéma du réseau WoodyToys
 
