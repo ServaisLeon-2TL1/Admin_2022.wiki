@@ -32,8 +32,11 @@ La société woodytoys à besoin d'un plan d'adressage pour tout ces bureaux/dé
 
 ## Identification et comparaison des solutions possibles
 
-Il existe deux solutions très connus possibles. Apache et NGINX, les deux sont gratuits. Ici en dessous vous trouvez une liste comparatif:
-1&2
+### Asterisk
+
+Asterisk, un pionnier dans pratiquement toutes les solutions VoIP et PBX open source. Une liste de fonctionnalités en constante évolution, est non seulement utilisée dans de nombreuses configurations à travers le monde. Utilisant beaucoup de protocolles courant comme SIP, H.323, SCCP (Cisco). Mais surtout IAX (InterAsterisk eXchange) il sert aussi bien à la connexion entre les différents serveurs Asterisk qu'à la communication avec les terminaux, avec lesquels il est ainsi possible de passer des appels en voix sur IP. Avec des fonctionnalités PBX standard telles que les menus de réponse vocale interactive, la distribution automatique des appels, les appels de conférence et la messagerie vocale standard, Asterisk peut transformer n'importe quel ordinateur en serveur de communication.
+
+
 
 | Caractéristique | Asterisk | FreeSWITCH | Elastix |
 |---|---|---|---|
