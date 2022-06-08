@@ -64,7 +64,20 @@ Asterisk convient parfaitement à la mise en place de systèmes dits PBX. Le ter
 Exchange) est souvent utilisé comme synonyme du système téléphonique local. L'avantage de ce
 système est que les appels internes peuvent être effectués directement et que le propriétaire du
 système téléphonique peut effectuer des appels internes gratuitement. Toutes les lignes externes
-restent inchangées, sans frais.
+restent inchangées, sans frais. 
+
+## Plan d'adressage
+
+| Poste | Adresse | VoiceMail | Type |   
+|---|---|---|---|
+| Directeur | 100 | | Fixe |
+| Secrétaire | 150 | | PC/Softphone |
+| Atelier | 201 | | Fixe |
+| Hangar | 202 | | Fixe |
+| Comptable aviable | 300 | | Fixe |
+| Comptable 1 | 301 | | Fixe |
+| Comptable 2 | 302 | | Fixe |
+| Commerciaux | 401 | | Fixe/GSM |
 
 ## Schéma du réseau WoodyToys
 
