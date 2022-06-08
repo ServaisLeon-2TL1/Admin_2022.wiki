@@ -1,13 +1,16 @@
 # Organisation des configurations
 
-Les fichiers de configuration du service A se trouvent ici (lien vers le répertoire github correspondant).
+Les fichiers de configuration du service DNS se trouvent ici [[https://github.com/ServaisLeon-2TL1/Admin_2022/tree/main/DNS]].
 
 Ils ont organisés de la manière suivante :
 
-    Les utilisateurs sont définis dans le fichier xxx.cfg
-    Le service principal est configuré dans le fichier yyy.cfg
-    ...
-    ...
+    |_etc
+         /bind
+               -db.l2-3
+               -named.conf.local
+               -named.conf.options
+
+
 
 # Maintenance
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
