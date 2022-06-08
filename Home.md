@@ -15,7 +15,7 @@
 | **Analyse**  |   | Léon (3*) | |  | Léon (2*) |  |
 | **Configuration**  | Léon (2*)  |   |   | Léon (3*)  |   |   |
 | **Documentation**  |  Léon (2*) |   |   |  Léon (3*) |   |   |
-| **Sécurisation**  |   |   |   |   |   |   |
+| **Sécurisation**  |  Léon (2*) |   |   | Léon (3*)  |   |   |
 
 
 ## Plan de travail
