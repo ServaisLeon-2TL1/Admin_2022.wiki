@@ -44,11 +44,30 @@ Ajouter un record correct de SPF dans le fichier DNS.
 
 * SPAM
 
-
->
+> Consiste par la réception de mail non voulu, souvent rempli de pub. Si le serveur mail est mal configuré il actera comem serveur relais qui à comme conséquences qu'il sera banni par d'autre serveur.
 
 > > * Contre-mesures
+Installer des plateforme comme SpamAssasin et les configurer correctement.
 
-# Choix des contre-mesures et justification.
+# Contre-mesures mise en place
+
+## SPF
+
+* SPF (Sender Policy Framework) est une méthode de protection contre le spam basée sur l'autorisation de l'expéditeur de l'e-mail. L'enregistrement SPF est une information supplémentaire dans les paramètres DNS de votre domaine. Elle définit quels serveurs de messagerie sont autorisés à envoyer des e-mails. Ca veut dire que juste mon serveur avec l'IP "176.96.231.180" peut envoyer des mail pour ce domaine:
+![grafik](https://user-images.githubusercontent.com/56824199/172687418-b5ef8359-9a42-4711-b93d-014748ccf50e.png)
+
+### Test
+
+![grafik](https://user-images.githubusercontent.com/56824199/172687635-ad5b1888-2098-4819-8cb7-2efb005286c8.png)
+
+
+
+
+
+
 
 # Identification des risques résiduels (non-couverts par des contre-mesures)
+
+## Sources
+
+"Gregor Longariva ", http://www.postfix.org/linuxmag.200006/postfix.html [08.06.2022]
