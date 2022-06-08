@@ -10,7 +10,7 @@
 * Sécurisation du service B
 
 # Service Mail
-* Etat des configurations du service B
+* [[Etat des configurations du service Mail]]
 * Documentation du service B
 * Sécurisation du service B
 
