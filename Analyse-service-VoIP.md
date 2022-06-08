@@ -1,5 +1,3 @@
-# Analyse du service WEB
-
 Responsable : Léon Servais
 
 
