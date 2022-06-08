@@ -2,7 +2,9 @@
 
 Les fichiers de configuration du service DNS se trouvent ici [[https://github.com/ServaisLeon-2TL1/Admin_2022/tree/main/DNS]].
 
-Ils ont organisés de la manière suivante :
+Organisés de la manière suivante :
+
+Dans le container créer par le dockerfile les fichier de configuration sont placer dans /etc/bind
 
     |_etc
          /bind
@@ -10,6 +12,11 @@ Ils ont organisés de la manière suivante :
                -named.conf.local
                -named.conf.options
 
+* Le fichier db.l2-3 contient tout les records pour résoudre toutes les requêtes DNS de chaque service sur le domaine l2-3.ephec-ti.be
+* Le fichier named.conf.local contient la configuration par zone. En ce moment il y a qu'une zone mais il peut y avoir plusieurs si on le souhaite.
+* Le fichier named.conf.options est la pour configurer les paramètres de sécurité ou autres configuration pour toutes les zones du serveur.
+
+Car il y a que un DNS externe l'organisation des fichier est très basique est simple à comprendre.
 
 
 # Maintenance
@@ -30,12 +37,20 @@ Ils ont organisés de la manière suivante :
 
 En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug :
 
-    Logs : Fichiers /X/Y/logs.log
-    Procédure de test 1 : Taper la commande "...." pour tester la joignabilité du service. Si résultat XXX : Le problème vient de <...>, sinon, le problème ailleurs.
-    Procédure de test 2 : Taper la commande "...." pour tester si le service répond XX à une requête YY. Si résultat XXX : Le problème vient de <...>, sinon, le problème ailleurs.
+   * Logs : /var/log/syslog pour trouver les logs de bind9
+   * Installation de dnsutils - apt install dnsutils
+   * Effectuer des différents dig sur les différents services déployer:
+     > dig -t SOA l2-3.ephec-ti.be
+     > dig -t MX l2-3.ephec-ti.be
+     > dig -t smtp.l2-3.ephec-ti.be
+     > dig -t pop3.l2-3.ephec-ti.be
+     > dig -t imap.l2-3.ephec-ti.be
+     > dig -t www.l2-3.ephec-ti.be
+   * Verifier le fichier de zone avec la commande suivante: named-checkconf /etc/bind/named.conf
 
 ## Erreurs fréquentes
 
-    Oubli de la configuration des ports UDP => le service n'est pas joignable
-    Permissions incorrectes sur le fichier XXX => La page demandée ne s'affiche pas
-    ...
+   * Problème de syntaxe par exemple oublier de fermer un textes avec ";" ou terminer le nom de domaine par un ".".
+   * Erreur dans l'adresse IP.
+   * Le Glue Record n'est pas correctement encoder.
+
