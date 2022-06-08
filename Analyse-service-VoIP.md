@@ -34,7 +34,8 @@ La société woodytoys à besoin d'un plan d'adressage pour tout ces bureaux/dé
 
 Il existe deux solutions très connus possibles. Apache et NGINX, les deux sont gratuits. Ici en dessous vous trouvez une liste comparatif:
 1&2
-| Caractéristique | Asterisk | FreeSwitch | 3CX
+
+| Caractéristique | Asterisk | FreeSwitch | 3CX |
 |---|---|---|
 | Prix | Gratuit | Gratuit | |
 | Language | C | C | |
@@ -79,5 +80,5 @@ Les deux sites étant en DMZ (www et b2b), ils sont  accessibles via Internet do
 ## Sources
 
  * [1] Daniel Noworatzky, "All-about-freeswitch-and-how-it-compares-with-asterisk", 9 septembre 2020, https://telecomreseller.com/2020/09/09/all-about-freeswitch-and-how-it-compares-with-asterisk/ [10.05.2022]
- * [2] KnowHow, "NGINX vs. Apache: Die beliebtesten Open-Source-Webserver im Vergleich", 8 novembre 2017, https://elektronikbasteln.pl7.de/eine-einfache-asterisk-konfiguration-fuer-einen-sip-server-als-telefonanlage [10.05.2022]
+ * [2] Volker Lange-Janson, "Eine einfache Asterisk-Konfiguration für einen SIP-Server als Telefonanlage", 1 mai 2022, https://elektronikbasteln.pl7.de/eine-einfache-asterisk-konfiguration-fuer-einen-sip-server-als-telefonanlage [10.05.2022]
  * [3] https://de.ryte.com/wiki/Apache_HTTP_Server
