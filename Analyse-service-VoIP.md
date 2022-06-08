@@ -32,13 +32,22 @@ La société woodytoys à besoin d'un plan d'adressage pour tout ces bureaux/dé
 
 ## Identification et comparaison des solutions possibles
 
-### Asterisk
+### Asterisk [3] [1]
 
 Asterisk, un pionnier dans pratiquement toutes les solutions VoIP et PBX open source. Une liste de fonctionnalités en constante évolution, est non seulement utilisée dans de nombreuses configurations à travers le monde. Utilisant beaucoup de protocolles courant comme SIP, H.323, SCCP (Cisco). Mais surtout IAX (InterAsterisk eXchange) il sert aussi bien à la connexion entre les différents serveurs Asterisk qu'à la communication avec les terminaux, avec lesquels il est ainsi possible de passer des appels en voix sur IP. Avec des fonctionnalités PBX standard telles que les menus de réponse vocale interactive, la distribution automatique des appels, les appels de conférence et la messagerie vocale standard, Asterisk peut transformer n'importe quel ordinateur en serveur de communication.
 
+### FreeSWITCH [3] [5]
 
+FreeSWITCH était à l'origine également basé sur la plate-forme Asterisk et a été créé et développé par trois des développeurs originaux de la plate-forme Asterisk.FreeSWITCH se concentre sur la modulation, le support multi-plateforme, l'évolutivité et la stabilité et offre l'une des plateformes les plus flexibles pour créer votre propre suite. FreeSWITCH supporte SIP, H.323 et même WebRTC pour profiter des dernières technologies. Il est également facile à intégrer et à connecter à d'autres plates-formes PBX open source populaires. 
+ 
 
-| Caractéristique | Asterisk | FreeSWITCH | Elastix |
+### Elastix [3]
+
+Basé à l'origine sur la plateforme Asterisk, Elastix offre un logiciel serveur de communications unifiées open source avec des fonctions IP-PBX, e-mail, messagerie instantanée, fax et même de collaboration. En raison de son orientation vers le marché des entrepreneurs, cet outil est entièrement gratuit pour une utilisation commerciale ou personnelle. Il intègre également des fonctions provenant d'autres projets open source tels que FreePBX, HylaFAX, Openfire et Postfix, afin de compléter tous les produits de CU disponibles.
+
+[3]
+
+| Caractéristique | Asterisk | FreeSWITCH | Elastix |   
 |---|---|---|---|
 | Gratuit | Oui | Oui | Non |
 | GUI/Config Basé Web| Oui | Non | Oui |
