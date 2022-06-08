@@ -1,8 +1,5 @@
-# Analyse du service WEB
-
 Responsable : Léon Servais
 
-Statut de l'étape : en cours de réalisation
 
 ## Besoins techniques 
 
