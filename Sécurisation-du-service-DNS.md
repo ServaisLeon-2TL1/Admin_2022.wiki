@@ -11,7 +11,7 @@
 
 * Man-in-the-Middle (MITM)
 
-# Contre-mesures contrant les risques identifiés
+
 
 # Choix des contre-mesures et justification.
 
