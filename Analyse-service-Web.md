@@ -28,7 +28,7 @@ Il existe deux solutions très connus possibles. Apache et NGINX, les deux sont 
 
 
 
-## Choix et justification d'une solution
+## Choix et justification d'une solution [4]
 
 Le serveur Apache suffit complètment pour les demandes du client. Grâce à sa structure modulaire, différentes fonctions peuvent être intégrées en option. Une combinaison courante est une base de données telle que MySQL avec un langage de script côté serveur tel que PHP, Perl ou Python, qui permet un déploiement dynamique des sites web.
  
@@ -42,13 +42,13 @@ Le serveur WEB ce trouve dans la DMZ pour qu'il soit accesible depuis l'extérie
 
 ## Liste des tâches
 
-    * Étape 1 : Configurer IIS. ...
-    * Étape 2 : Télécharger les fichiers. ...
-    * Étape 3 : Extraire les fichiers. ...
-    * Étape 4 : Configuration d'Apache. ...
-    * Étape 4 : modification de la racine de la page Web (facultatif) ...
-    * Étape 5 : Test de votre installation. ...
-    * Étape 6 : installation d'Apache en tant que service Windows.
+    * Étape 1 : Mettre à jour le système et ces packages.
+    * Étape 2 : Installer Apache.
+    * Étape 3 : Modifier le pare-feu.
+    * Étape 4 : Tester le serveur web.
+    * Étape 5 : Modifier le fichier du site web
+    * Étape 6 : Redémarrer le service
+    
 
 
 
@@ -56,5 +56,5 @@ Le serveur WEB ce trouve dans la DMZ pour qu'il soit accesible depuis l'extérie
 
  * [1] Tonino Jankov, "Nginx gegen Apache: Webserver Showdown", 10 février 2022, https://kinsta.com/de/blog/nginx-vs-apache/ [10.05.2022]
  * [2] KnowHow, "NGINX vs. Apache: Die beliebtesten Open-Source-Webserver im Vergleich", 8 novembre 2017, https://www.ionos.de/digitalguide/server/knowhow/nginx-vs-apache-ein-webserver-vergleich/ [10.05.2022]
- * [3] https://de.ryte.com/wiki/Apache_HTTP_Server
+ * [3] https://de.ryte.com/wiki/Apache_HTTP_Server [12.05.2022]
  * [4] Wiki IONOS "Apache-Webserver einrichten und konfigurieren", 19 février 2019, https://www.ionos.de/digitalguide/server/konfiguration/apache-webserver-einrichten-so-wirds-gemacht/ [27.05.2022]
