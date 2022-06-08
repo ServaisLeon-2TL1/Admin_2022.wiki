@@ -25,15 +25,9 @@ Car il y a qu'un DNS externe l'organisation des fichier est très basique est si
 
 
 <Liste des commandes avec explication de chaque étape>
-## Procédure en cas d'ajout d'un nouvel utilisateur
-
-<Liste des commandes avec explication de chaque étape>
-## Procédure en cas de départ d'un employé
-
-<Liste des commandes avec explication de chaque étape>
 ## Procédure en cas d'ajout d'une nouvelle page web
 
-<Liste des commandes avec explication de chaque étape>
+
 # Troubleshooting
 ## Procédures et collecte d'information
 
