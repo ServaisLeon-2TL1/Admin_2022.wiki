@@ -60,6 +60,16 @@ Installer des plateforme comme SpamAssasin et les configurer correctement.
 
 ![grafik](https://user-images.githubusercontent.com/56824199/172687635-ad5b1888-2098-4819-8cb7-2efb005286c8.png)
 
+## DMARC
+
+* DMARC est l'acronyme de "domain-based message authentication, reporting, and compliance". Elle est conçue pour réduire les abus de courrier électronique. Cette technologie s'appuie sur les spécifications DKIM (Domain Keys Identified Mail) et SPF (Sender Policy Framework). 
+Les politiques DMARC vous permettent de spécifier que le courrier électronique doit être protégé par les méthodes SPF (Sender Policy Framework) et DKIM (DomainKeys Identified Mail). En outre, vous pouvez utiliser cette politique pour définir la manière dont les destinataires traitent les messages électroniques en fonction des résultats des vérifications DKIM et SPF, et la manière dont les propriétaires de domaines sont informés des abus.
+![grafik](https://user-images.githubusercontent.com/56824199/172688920-c4b9cac8-a14c-4d38-812b-63b81838c6fc.png)
+
+> Test
+![grafik](https://user-images.githubusercontent.com/56824199/172688834-e3b9845c-dfc6-43e0-913e-0167a8911e98.png)
+
+
 
 
 
@@ -70,4 +80,6 @@ Installer des plateforme comme SpamAssasin et les configurer correctement.
 
 ## Sources
 
-"Gregor Longariva ", http://www.postfix.org/linuxmag.200006/postfix.html [08.06.2022]
+[1] "Gregor Longariva ", http://www.postfix.org/linuxmag.200006/postfix.html [08.06.2022]
+[2] "Ionos Wiki", "Spam-Versand vermeiden mit SPF-Record", https://www.ionos.de/hilfe/domains/mailserver-und-verwandte-records-konfigurieren/spam-versand-vermeiden-mit-spf-record/ [08.06.2022]
+[3] "Ionos Wiki", "DMARC-Record für eine Domain konfigurieren",https://www.ionos.de/hilfe/domains/mailserver-und-verwandte-records-konfigurieren/dmarc-record-fuer-eine-domain-konfigurieren/ [08.06.2022]
