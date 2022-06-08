@@ -6,14 +6,14 @@
 * [[Sécurisation du service DNS]]
 
 # Service Web 
-* [Analyse service Web](https://github.com/ServaisLeon-2TL1/Admin_2022/wiki/Analyse-WEB)
+* [[Analyse service Web]]
 * Sécurisation du service B
 
 # Service Mail
 * [[Etat des configurations du service Mail]]
-* Documentation du service B
-* Sécurisation du service B
+* [[Documentation du service Mail]]
+* [[Sécurisation du service Mail]]
 
 # Service VoIP
-* [Analyse service Web](https://github.com/ServaisLeon-2TL1/Admin_2022/wiki/)
+* [[Analyse service VoIP]]
 * Sécurisation du service B
