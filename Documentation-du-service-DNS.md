@@ -31,9 +31,6 @@ Car il y a qu'un DNS externe l'organisation des fichier est très basique est si
 > sudo docker run -dit -p 53:53/udp tag
 
 
-<Liste des commandes avec explication de chaque étape>
-## Procédure en cas d'ajout d'une nouvelle page web
-
 
 # Troubleshooting
 ## Procédures et collecte d'information
