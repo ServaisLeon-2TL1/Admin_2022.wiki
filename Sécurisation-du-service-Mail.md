@@ -49,7 +49,7 @@ Les politiques DMARC vous permettent de spécifier que le courrier électronique
 ## SpamAssasin
 
 * Le filtre SpamAssassin effectue une analyse du contenu des e-mails entrants. Des points de pénalité sont attribués pour les caractéristiques qui indiquent un spam. Plus un e-mail reçoit de points de pénalité, plus la probabilité qu'il s'agisse d'un spam est élevée. 
-À partir d'un score de 5, l'objet d'un e-mail est marqué [SPAM].  À partir d'un score de 20, un e-mail est directement supprimé du serveur. 
+À partir d'un score de 5, l'objet d'un e-mail est marqué [SPAM].
 
 > Test
 ![grafik](https://user-images.githubusercontent.com/56824199/186469099-c67da00b-31b8-4e12-8954-79cad6554b24.png)
