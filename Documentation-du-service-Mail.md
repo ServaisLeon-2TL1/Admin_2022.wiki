@@ -40,7 +40,7 @@ Les fichiers de configuration du service Mail ce trouvent ici [[https://github.c
 
 ### Explication des différents fichier
 
-* postfix
+* **postfix**
 
     - main.cf
      > `Le fichier main.cf est le noyau de votre configuration Postfix. Presque tous les changements de configuration se produisent dans ce fichier. Ne liste qu'une partie des quelque 300 paramètres pendant l'installation de Postfix. La plupart des paramètres Postfix n'ont pas besoin d'être modifiés, mais la flexibilité est là quand elle est nécessaire. `
@@ -52,7 +52,7 @@ Les fichiers de configuration du service Mail ce trouvent ici [[https://github.c
      > `Permettent de récupérer les adresses mail des aliases, des domaines ainsi que les utilisateurs.`
     
 
-* dovecot
+* **dovecot**
 
     - 10-auth.conf
      > `Si vous voulez utiliser TLS/SSL ou non et indiquez les informations d'authentification avec un include.`
@@ -74,7 +74,7 @@ Les fichiers de configuration du service Mail ce trouvent ici [[https://github.c
     
 
 
-* spamassassin
+* **spamassassin**
 
     - local.cf
      > `A partir de quand un mail est considéré comme "Spam" à l'aide d'un score` 
