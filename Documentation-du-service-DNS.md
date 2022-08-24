@@ -64,7 +64,14 @@ En cas de dysfonctionnement, voici les éléments à observer pour trouver des i
 
 ## Erreurs fréquentes (symptômes - explication - correction)
 
-   * Problème de syntaxe par exemple oublier de fermer un textes avec ";" ou terminer le nom de domaine par un ".".
-   * Erreur dans l'adresse IP.
-   * Le Glue Record n'est pas correctement encoder.
+*  Il faut être très attentif aux configurations DNS pour maintenir le bonne synthaxe. Il ne faut jamais oublier un "." ou un " ;", sinon le serveur ne peut pas interpréter les records.
+* Après avoir signé la zone avec dnssec, n'oubliez pas d'ajouter le nouveau fichier de zone signé dans "named.conf.local".
+* Ne pas oublier de mettre le nom de la zone correcte quand vous copier une config en haut du fichier de zone ($ORIGIN).
+* Libérer le port 53 sur UDP et TCP lors de l'exécution du conteneur Docker.
+* Si le serveur est lent pour télécharger des packages ajouter ces nameservers dans "resolv.conf"
+> nameserver 8.8.8.8
+nameserver 8.8.4.4
+nameserver 2001:4860:4860::8888
+nameserver 2001:4860:4860::8844
+
 
