@@ -79,9 +79,6 @@ Les politiques DMARC vous permettent de spécifier que le courrier électronique
 
 
 
-> Test
-![grafik](https://user-images.githubusercontent.com/56824199/172688834-e3b9845c-dfc6-43e0-913e-0167a8911e98.png)
-
 ## SpamAssasin
 
 * Le filtre SpamAssassin effectue une analyse du contenu des e-mails entrants. Des points de pénalité sont attribués pour les caractéristiques qui indiquent un spam. Plus un e-mail reçoit de points de pénalité, plus la probabilité qu'il s'agisse d'un spam est élevée. 
