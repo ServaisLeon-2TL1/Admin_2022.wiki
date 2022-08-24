@@ -61,7 +61,8 @@ Les politiques DMARC vous permettent de spécifier que le courrier électronique
 
 * Les enregistrements PTR correspondent aux contraire des enregistrements A. Au lieu d'associer un nom de domaine à une adresse IP, l'inverse est fait. Par conséquent, les enregistrements PTR permettent le reverse DNS.
 
-> Test
+![grafik](https://user-images.githubusercontent.com/56824199/186537728-5ee1d55c-944f-4f02-bd14-a503a8403f19.png)
+
 
 ## SSL/TLS
 
@@ -75,6 +76,8 @@ Les politiques DMARC vous permettent de spécifier que le courrier électronique
 ## Le serveur SMTP n’accepte de relayer que les mails de l’entreprise (non open-relay)
 
 * 
+![grafik](https://user-images.githubusercontent.com/56824199/186537904-b82dc2c2-3637-4455-8c2f-135487657f22.png)
+
 
 > Test 
 ![grafik](https://user-images.githubusercontent.com/56824199/172692788-c467ab1c-9124-4542-a9b8-08eb88d15a70.png)
