@@ -66,6 +66,13 @@ Installer des plateforme comme SpamAssasin et les configurer correctement.
 Les politiques DMARC vous permettent de spécifier que le courrier électronique doit être protégé par les méthodes SPF (Sender Policy Framework) et DKIM (DomainKeys Identified Mail). En outre, vous pouvez utiliser cette politique pour définir la manière dont les destinataires traitent les messages électroniques en fonction des résultats des vérifications DKIM et SPF, et la manière dont les propriétaires de domaines sont informés des abus.
 ![grafik](https://user-images.githubusercontent.com/56824199/172688920-c4b9cac8-a14c-4d38-812b-63b81838c6fc.png)
 
+## DKIM
+
+> Test
+![grafik](https://user-images.githubusercontent.com/56824199/186469926-d4a47f00-f1ed-4ad6-9a5c-208a1d475c80.png)
+
+
+
 > Test
 ![grafik](https://user-images.githubusercontent.com/56824199/172688834-e3b9845c-dfc6-43e0-913e-0167a8911e98.png)
 
