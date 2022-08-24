@@ -12,6 +12,10 @@
 
 > Depuis que les applications de messagerie électronique prennent en charge les pièces jointes, ces dernières sont utilisées pour diffuser des logiciels malveillants. Et depuis que les applications de messagerie électronique prennent en charge le contenu exécutable, comme c'est le cas sur le Web, les pirates ont appris à l'utiliser pour eux-mêmes et pour diffuser du code malveillant.
 
+### Spamming
+
+> Le terme "spamming" vient du terme anglais "spam" qui signifie "pourrir". Le spamming désigne un processus par lequel des messages non souhaités sont transmis (généralement par mail).
+
 # Contre-mesures mise en place
 
 ## SPF
