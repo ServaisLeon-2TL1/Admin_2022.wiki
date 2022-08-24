@@ -27,9 +27,23 @@ Que faire confiances à des sites HTTPS. Protéger le serveur DNS avec un pare-f
 
 ## DNSSEC
 
-Pour créer und signature cryptographique des record DNS. Ils font simplement ajoutes cette ligne dans "named.conf.options":
+Pour créer und signature cryptographique des record DNS on doit suivre ces étappes:
 
-![grafik](https://user-images.githubusercontent.com/56824199/172698126-c8eca506-be4e-48b2-8c47-3b5bc28a8ff2.png)
+1. `dnssec-keygen -a RSASHA256 -b 2048 -f KSK l2-3.ephec.de`    -> Création de Key Signing Key
+2. `dnssec-keygen -a RSASHA256 -b 1280 l2-3.ephec.de`    -> Création de clés pour le fichier de zone
+3. Dans "named.conf.options" ajouter:
+![grafik](https://user-images.githubusercontent.com/56824199/186532666-d75cbdda-5395-46d3-9807-4a5d08fa9e04.png)
+4. Ajouter les deux fichier dans "db.l2-3"
+![grafik](https://user-images.githubusercontent.com/56824199/186532741-a4f922b1-6794-4435-8201-46170ad50a4a.png)
+5. `sudo dnssec-signzone -o l2-3.ephec.de -N INCREMENT -t -k Kl2-3.ephec.de.+008+22306.key db.l2-3 Kl2-3.ephec.de.+008+40161.key`    -> Pour signer la zone
+6. Pas oublier d'ajouter le fichier "db.l2-3.signed" génerer avec la commande si dessus dans "named.conf.local"
+
+
+
+> Test
+
+![grafik](https://user-images.githubusercontent.com/56824199/186531532-f80c5676-712a-4070-b12f-ce0d58a65ecc.png)
+
 
 ## Recursion
 
