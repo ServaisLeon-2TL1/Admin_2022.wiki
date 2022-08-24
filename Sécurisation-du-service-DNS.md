@@ -54,9 +54,10 @@ Pour cela on doit simplement ajouter ces deux lignes dans "named.conf.options":
 
 
 
+## Transfert de zone
 
-
-
+* Pour empêcher le transfert de zone il suffit d'ajouter dans "named.conf.options":
+`allow-transfer { none; };`
 
 Sources:
 
