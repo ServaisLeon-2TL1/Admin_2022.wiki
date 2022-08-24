@@ -51,16 +51,16 @@ Organisés de la manière suivante :
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
 
 * Pour mettre à jour le service Postfix ont doit effectuer cette commande:
-> apt-get install --only-upgrade postfix
-> systemctl restart postfix
+   - `apt-get install --only-upgrade postfix`
+   - `systemctl restart postfix`
 
 * Pour mettre à jour le service Dostfix ont doit effectuer cette commande:
-> apt-get install --only-upgrade dovecot
-> systemctl restart dovecot
+   - `apt-get install --only-upgrade dovecot`
+   - `systemctl restart dovecot`
 
 * Pour mettre à jour le service spamassassin ont doit effectuer cette commande:
-> apt-get install --only-upgrade spamassassin
-> systemctl restart spamassassin
+   - `apt-get install --only-upgrade spamassassin`
+   - `systemctl restart spamassassin`
 
 
 
