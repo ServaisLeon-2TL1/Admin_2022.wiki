@@ -24,8 +24,15 @@
   * Il est possible d'envoyer des mails entre personnes de l’entreprise
   * Il est possible d’envoyer des mails depuis n’importe quelle adresse vers une adresse de l’entreprise
 
- ### Ne fonctionnent pas :
-  * Il est possible d'envoyer un mail depuis une adresse de l’entreprise vers l’extérieur
+ ### Vidéo et Screenshot
+
+
+
+https://user-images.githubusercontent.com/56824199/186480438-3c303e26-8cdd-45c0-9383-6f6562c51b17.mp4
+
+
+![grafik](https://user-images.githubusercontent.com/56824199/186480400-1048dc90-d118-4591-9468-bc495738edf7.png)
+
 
 
 
