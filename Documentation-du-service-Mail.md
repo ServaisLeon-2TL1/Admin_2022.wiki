@@ -55,16 +55,16 @@ Les fichiers de configuration du service Mail ce trouvent ici [[https://github.c
 * dovecot
 
     - 10-auth.conf
-     > Si vous voulez utiliser TLS/SSL ou non et indiquez les informations d'authentification avec un include.
+     > `Si vous voulez utiliser TLS/SSL ou non et indiquez les informations d'authentification avec un include.`
 
     - 10-mail.conf
-     > Ici, on peut indiquer où l'on souhaite placer les boîtes aux lettres des utilisateurs.
+     > `Ici, on peut indiquer où l'on souhaite placer les boîtes aux lettres des utilisateurs.`
 
     - 10-ssl.conf
-     > Si l'on utilise TLS/SSL et les dossiers où se trouvent les certificats
+     > `Si l'on utilise TLS/SSL et les dossiers où se trouvent les certificats`
 
     - auth-sql-conf.ext
-     > Montre à Dovecot les informations sur la façon d'accéder aux boîtes aux lettres dans la base de données 
+     > `Montre à Dovecot les informations sur la façon d'accéder aux boîtes aux lettres dans la base de données`
 
     - dovecot-sql.conf.ext
      > `Il contient toutes les informations nécessaires pour que Dovecot puisse se connecter à la base de données et rechercher les utilisateurs, etc...`
