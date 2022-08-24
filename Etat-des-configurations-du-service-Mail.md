@@ -28,7 +28,7 @@
 
 
 
-![video](https://ephec-my.sharepoint.com/:v:/g/personal/he201681_students_ephec_be/EVF4f3YLJyJOpcZqdPXuY70B6yf7YSRCcx46fitkgdtLuA?e=DJCto8)
+https://ephec-my.sharepoint.com/:v:/g/personal/he201681_students_ephec_be/EVF4f3YLJyJOpcZqdPXuY70B6yf7YSRCcx46fitkgdtLuA?e=DJCto8
 
 
 
