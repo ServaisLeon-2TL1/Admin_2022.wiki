@@ -44,6 +44,10 @@ Car il y a qu'un DNS externe l'organisation des fichier est très basique est si
 * pop3            IN     CNAME           mail
 * imap            IN     CNAME           mail
 
+> > Pour ajouter un serveur WEB "XXX.l2-3.ephec.de"
+
+* XXX     IN      A       51.68.172.249
+
  
 
 # Troubleshooting
