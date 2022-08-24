@@ -80,7 +80,7 @@ Les fichiers de configuration du service Mail ce trouvent ici [[https://github.c
      > `A partir de quand un mail est considéré comme "Spam" à l'aide d'un score` 
    
     - spamassassin
-     > ``
+     > `Si l'on veut activer ou déactiver le filtre spam`
 
 
 
