@@ -53,18 +53,24 @@ Installer des plateforme comme SpamAssasin et les configurer correctement.
 
 ## SPF
 
-* SPF (Sender Policy Framework) est une méthode de protection contre le spam basée sur l'autorisation de l'expéditeur de l'e-mail. L'enregistrement SPF est une information supplémentaire dans les paramètres DNS de votre domaine. Elle définit quels serveurs de messagerie sont autorisés à envoyer des e-mails. Ca veut dire que juste mon serveur avec l'IP "176.96.231.180" peut envoyer des mail pour ce domaine:
-![grafik](https://user-images.githubusercontent.com/56824199/186470145-f8d4682f-f00c-4ea9-b83b-36c1f20599b1.png)
+* SPF (Sender Policy Framework) est une méthode de protection contre le spam basée sur l'autorisation de l'expéditeur de l'e-mail. L'enregistrement SPF est une information supplémentaire dans les paramètres DNS de votre domaine. Elle définit quels serveurs de messagerie sont autorisés à envoyer des e-mails. Ca veut dire que juste mon serveur avec l'IP "51.68.172.249" peut envoyer des mail pour ce domaine:
 
 > Test
 
-![grafik](https://user-images.githubusercontent.com/56824199/172687635-ad5b1888-2098-4819-8cb7-2efb005286c8.png)
+![grafik](https://user-images.githubusercontent.com/56824199/186470145-f8d4682f-f00c-4ea9-b83b-36c1f20599b1.png)
+
+
 
 ## DMARC
 
 * DMARC est l'acronyme de "domain-based message authentication, reporting, and compliance". Elle est conçue pour réduire les abus de courrier électronique. Cette technologie s'appuie sur les spécifications DKIM (Domain Keys Identified Mail) et SPF (Sender Policy Framework). 
 Les politiques DMARC vous permettent de spécifier que le courrier électronique doit être protégé par les méthodes SPF (Sender Policy Framework) et DKIM (DomainKeys Identified Mail). En outre, vous pouvez utiliser cette politique pour définir la manière dont les destinataires traitent les messages électroniques en fonction des résultats des vérifications DKIM et SPF, et la manière dont les propriétaires de domaines sont informés des abus.
-![grafik](https://user-images.githubusercontent.com/56824199/172688920-c4b9cac8-a14c-4d38-812b-63b81838c6fc.png)
+
+> Test
+
+![grafik](https://user-images.githubusercontent.com/56824199/186470378-ced89497-07f6-44f8-8722-8474554e7cf7.png)
+
+
 
 ## DKIM
 
@@ -98,6 +104,8 @@ Les politiques DMARC vous permettent de spécifier que le courrier électronique
 * Pour le chiffrement de la communication j'ai utiliser des certificat SSL/TLS.
 
 > Test
+
+![grafik](https://user-images.githubusercontent.com/56824199/186470527-efb22aff-c8c6-4ffb-97cd-c2411be46b39.png)
 
 
 ## Le serveur SMTP n’accepte de relayer que les mails de l’entreprise (non open-relay)
