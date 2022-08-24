@@ -30,7 +30,21 @@ Car il y a qu'un DNS externe l'organisation des fichier est très basique est si
 * Et ensuite relancer l'image:
 > sudo docker run -dit -p 53:53/udp tag
 
+## Comment ajouter des records?
 
+# Records DNS
+
+> Dans le fichier l2-3.ephec.de
+
+>> Pour ajouter un serveur mail avec le domaine "ephec-ti.be" ajouter ces records:
+
+* @               IN     MX       10     mail.ephec-ti.be.
+* mail            IN     A               51.68.172.249
+* smtp            IN     CNAME           mail
+* pop3            IN     CNAME           mail
+* imap            IN     CNAME           mail
+
+ 
 
 # Troubleshooting
 ## Procédures et collecte d'information
@@ -48,7 +62,7 @@ En cas de dysfonctionnement, voici les éléments à observer pour trouver des i
      * > dig -t www.l2-3.ephec-ti.be
    * Verifier le fichier de zone avec la commande suivante: named-checkconf /etc/bind/named.conf
 
-## Erreurs fréquentes
+## Erreurs fréquentes (symptômes - explication - correction)
 
    * Problème de syntaxe par exemple oublier de fermer un textes avec ";" ou terminer le nom de domaine par un ".".
    * Erreur dans l'adresse IP.
