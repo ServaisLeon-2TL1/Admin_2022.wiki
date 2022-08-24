@@ -3,7 +3,7 @@
 Les fichiers de configuration du service Mail ce trouvent ici [[https://github.com/ServaisLeon-2TL1/Admin_2022/tree/main/Mail]].
 
 
-Organisés de la manière suivante :
+### Organisés de la structure suivante :
 
 * db
 
@@ -25,7 +25,6 @@ Organisés de la manière suivante :
     - master.cf
     - virtual-aliases.cf
     - virtual-domains.cf
-    - virtual email2email.cf
     - virtual-users.cf
 
 * opendkim
@@ -39,10 +38,40 @@ Organisés de la manière suivante :
     - local.cf
     - spamassassin
 
+### Explication des différents fichier
 
+* postfix
 
+    - main.cf
+     > `Le fichier main.cf est le noyau de votre configuration Postfix. Presque tous les changements de configuration se produisent dans ce fichier. Ne liste qu'une partie des quelque 300 paramètres pendant l'installation de Postfix. La plupart des paramètres Postfix n'ont pas besoin d'être modifiés, mais la flexibilité est là quand elle est nécessaire. `
 
+    - master.cf
+     > `Le fichier master.cf contient une ligne pour chaque service ou transport Postfix. Chaque ligne comporte des colonnes qui spécifient comment chaque programme doit fonctionner dans le cadre du système Postfix global.`
 
+    - virtual-aliases.cf & virtual-domains.cf & virtual-users.cf
+     > `Permettent de récupérer les adresses mail des aliases, des domaines ainsi que les utilisateurs.`
+    
+
+* dovecot
+
+    - 10-auth.conf
+     > 
+
+    - 10-mail.conf
+     > 
+
+    - 10-ssl.conf
+     > 
+
+    - auth-sql-conf.ext
+     > 
+
+    - dovecot-sql.conf.ext
+     > `Il contient toutes les informations nécessaires pour que Dovecot puisse se connecter à la base de données et rechercher les utilisateurs, etc...`
+    - dovecot.conf
+
+     > `La configuration par défaut démarre à partir de dovecot.conf, qui contient une instruction !include conf.d/*.conf pour lire le reste de la configuration. `
+    
 
 
 
@@ -62,14 +91,37 @@ Organisés de la manière suivante :
    - `apt-get install --only-upgrade spamassassin`
    - `systemctl restart spamassassin`
 
+##  Ajouter/Supprimer/Modifier/Lire des boites mail
 
+### Connecter à la DB (La même étappe pour ajouter/supprimer/modifier)
 
-* Pour modifier un record on doit modifier le fichier zone "db.l2-3". Ensuite on doit reconstruire l'image avec cette commande:
-> sudo docker build -t tag. 
-* Et ensuite relancer l'image:
-> sudo docker run -dit -p 53:53/udp tag
+   - `sudo mysql -uroot -p`
+   - Password: `MariaDB`
 
+### Ajouter
 
+* Exemple pour ajouter l'utilisateur "Contact" avec l'adresse mail "contact@l2-3.ephec.de"
+
+  > INSERT INTO virtual_Users (domain_name,email,password,fullname,department)
+  VALUES ('l2-3.ephec.de','contact@l2-3.ephec.de',TO_BASE64(UNHEX(SHA2('contact', 512))),'Contact','EPHEC');
+
+### Supprimer
+
+* Exemple pour supprimer l'utilisateur avec l'adresse mail "contact@l2-3.ephec.de"
+
+  > Delete FROM `virtual_Users` WHERE email='contact@l2-3.ephec.de';
+  
+### Modifier
+
+* Exemple pour modifier l'utilisateur "Contact" avec l'adresse mail "contact@l2-3.ephec.de" avec la nouvelle adresse mail "vente@l2-3.ephec.de".
+
+   > UPDATE `virtual_Users` SET email='vente@l2-3.ephec.de' WHERE email='contact@l2-3.ephec.de';
+
+### Lire boite mail
+
+* Exemple pour lire la boite mail de l'utilisateur avec l'adresse mail "contact@l2-3.ephec.de"
+
+   > sudo mail -f /var/mail/l2-3.ephec.de/contact/
 
 # Troubleshooting
 ## Procédures et collecte d'information
