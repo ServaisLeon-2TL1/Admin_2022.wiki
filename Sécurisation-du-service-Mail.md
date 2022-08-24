@@ -54,7 +54,7 @@ Installer des plateforme comme SpamAssasin et les configurer correctement.
 ## SPF
 
 * SPF (Sender Policy Framework) est une méthode de protection contre le spam basée sur l'autorisation de l'expéditeur de l'e-mail. L'enregistrement SPF est une information supplémentaire dans les paramètres DNS de votre domaine. Elle définit quels serveurs de messagerie sont autorisés à envoyer des e-mails. Ca veut dire que juste mon serveur avec l'IP "176.96.231.180" peut envoyer des mail pour ce domaine:
-![grafik](https://user-images.githubusercontent.com/56824199/172687418-b5ef8359-9a42-4711-b93d-014748ccf50e.png)
+![grafik](https://user-images.githubusercontent.com/56824199/186470145-f8d4682f-f00c-4ea9-b83b-36c1f20599b1.png)
 
 > Test
 
