@@ -58,12 +58,12 @@ En cas de dysfonctionnement, voici les éléments à observer pour trouver des i
    * Logs : /var/log/syslog pour trouver les logs de bind9
    * Installation de dnsutils - apt install dnsutils
    * Effectuer des différents dig sur les différents services déployer:
-     * > dig -t SOA l2-3.ephec-ti.be
-     * > dig -t MX l2-3.ephec-ti.be
-     * > dig -t smtp.l2-3.ephec-ti.be
-     * > dig -t pop3.l2-3.ephec-ti.be
-     * > dig -t imap.l2-3.ephec-ti.be
-     * > dig -t www.l2-3.ephec-ti.be
+     * > dig -t SOA l2-3.ephec.de
+     * > dig -t MX l2-3.ephec.de
+     * > dig -t smtp.l2-3.ephec.de
+     * > dig -t pop3.l2-3.ephec.de
+     * > dig -t imap.l2-3.ephec.de
+     * > dig -t www.l2-3.ephec.de
    * Verifier le fichier de zone avec la commande suivante: named-checkconf /etc/bind/named.conf
 
 ## Erreurs fréquentes (symptômes - explication - correction)
